@@ -1,0 +1,5 @@
+# Datos privados: no subir a este repo
+conversion-saas/references/proyectos/
+*.csv
+!conversion-saas/assets/usuarios_plantilla.csv
+__pycache__/
