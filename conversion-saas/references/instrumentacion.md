@@ -25,4 +25,4 @@
 - Respetar el consentimiento de cookies; no meter datos personales en propiedades.
 
 ## Definir activación
-Es la primera vez que el usuario obtiene el resultado por el que vino (ej.: exportar o publicar un vídeo, no "subir un archivo"). Una definición por producto. Validarla: los activados deben pagar claramente más que los no activados. Si no, la definición está mal. La correlación no prueba causa.
+Es la primera vez que el usuario obtiene el resultado por el que vino (ej.: enviar la primera factura o publicar el primer proyecto, no "crear la cuenta"). Una definición por producto. Validarla: los activados deben pagar claramente más que los no activados. Si no, la definición está mal. La correlación no prueba causa.

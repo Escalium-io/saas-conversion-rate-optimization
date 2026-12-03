@@ -1,9 +1,11 @@
 ---
 name: conversion-saas
-description: Diagnosticar, mejorar y mantener la conversión de registro a pago en un SaaS (freemium, trial o reverse trial), con objetivo del 6 %. Úsala siempre que se hable de conversión, pocos usuarios de pago, onboarding, activación, paywall, precios, planes, checkout, trial, emails de ciclo de vida, churn, "la gente se registra y no paga", calidad del tráfico, o del lanzamiento de un SaaS nuevo, aunque no se use la palabra "conversión". Sirve para cualquier SaaS.
+description: Diagnosticar, mejorar y mantener la conversión de registro a pago en un SaaS (freemium, trial o reverse trial), con un objetivo ajustable (6 % por defecto). Úsala siempre que se hable de conversión, pocos usuarios de pago, onboarding, activación, paywall, precios, planes, checkout, trial, emails de ciclo de vida, churn, "la gente se registra y no paga", calidad del tráfico, o del lanzamiento de un SaaS nuevo, aunque no se use la palabra "conversión". Sirve para cualquier SaaS.
 ---
 
-# Conversión SaaS: objetivo 6 %
+# Conversión SaaS
+
+Objetivo por defecto: 6 %. Preguntar al usuario si quiere otro según su modelo, precio y público; donde se lea "6 %", usar el acordado y ajustar los escalones.
 
 ## La métrica (fijarla antes de nada)
 **Conversión = usuarios registrados en una cohorte que hacen su primer pago en los 30 días siguientes / registrados de esa cohorte.**

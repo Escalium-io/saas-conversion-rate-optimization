@@ -14,7 +14,7 @@ Son hipótesis a validar, no recetas garantizadas.
 
 ## Límites y paywall
 - Gratis: suficiente para comprobar el valor, no para vivir en él.
-- Paywall en el momento de intención (exportar en alta, siguiente vídeo, función avanzada), conservando el trabajo hecho.
+- Paywall en el momento de intención (exportar, superar el cupo, función avanzada), conservando el trabajo hecho.
 - Mostrar solo el plan que desbloquea lo que intentaba hacer, con enlace al resto.
 - Candidato a probar: reverse trial (7-14 días de Pro sin tarjeta y vuelta a gratis).
 

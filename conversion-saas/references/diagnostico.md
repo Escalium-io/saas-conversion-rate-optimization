@@ -17,7 +17,7 @@
 ## Activación → intención
 - El plan gratis resuelve todo el problema: % de activados que nunca tocan un límite.
 - El límite aparece antes de ver valor: % que toca límite sin estar activado.
-- Uso puntual (un lanzamiento cada varios meses): frecuencia de retorno. Pide créditos o pago por uso además de suscripción.
+- Uso puntual (una necesidad que aparece cada varios meses): frecuencia de retorno. Pide créditos o pago por uso además de suscripción.
 - No saben que existe el plan de pago o qué añade.
 
 ## Intención → checkout

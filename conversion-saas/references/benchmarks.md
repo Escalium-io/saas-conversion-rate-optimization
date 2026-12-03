@@ -13,6 +13,6 @@ Fuentes:
 Otras fuentes dan freemium en 2,6-3,7 % (First Page Sage, recogido por terceros). Las definiciones no coinciden.
 
 ## Cómo leerlo
-- Nuestro objetivo es 6 % a **30 días**, más exigente que esas cifras a 6 meses.
-- Criterio propio, sin dato que lo respalde: con público particular o creadores (poco presupuesto) es previsible convertir por debajo del B2B.
+- El objetivo por defecto, 6 % a **30 días**, más exigente que esas cifras a 6 meses.
+- Criterio propio, sin dato que lo respalde: con público particular o de poco presupuesto es previsible convertir por debajo del B2B.
 - Comparar visitante→pago además de registro→pago: pedir tarjeta sube el porcentaje y puede bajar el total de clientes.

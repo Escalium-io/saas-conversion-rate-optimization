@@ -1,6 +1,6 @@
 # Skill: conversion-saas
 
-Diagnosticar, mejorar y mantener la conversión de registro a pago en un SaaS. Objetivo: 6 % a 30 días (es un objetivo, no una garantía).
+Diagnosticar, mejorar y mantener la conversión de registro a pago en un SaaS. Sirve para cualquier SaaS. Objetivo por defecto: 6 % a 30 días, ajustable (es un objetivo, no una garantía).
 
 - `conversion-saas/SKILL.md`: proceso completo
 - `conversion-saas/references/`: diagnóstico, palancas, instrumentación, mantenimiento, lanzamiento y benchmarks
